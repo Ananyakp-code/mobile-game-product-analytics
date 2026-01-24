@@ -26,3 +26,9 @@ using event-level telemetry and transaction data. Metrics were
 validated at daily and cohort levels to ensure correctness before
 further analysis.
 
+Initial KPI validation was performed using Excel.
+Deeper retention, funnel, and experiment analysis was conducted
+using SQL and Python to generate scalable and reproducible insights,
+which were later visualized in Power BI dashboards.
+
+
