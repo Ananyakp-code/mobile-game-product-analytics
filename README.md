@@ -12,4 +12,17 @@ entire lifecycle:
 - Retention: D1, D3, D7 retention, churn rate
 - Monetization: ARPU((Avg revenue Per User), ARPDAU, payer conversion, LTV(Lifetime Value)
 - Experimentation: Retention and ARPU lift with statistical significance
+## Data Overview
+The dataset consists of four core tables:
+- Players: player attributes and install data
+- Events: event-based gameplay telemetry
+- Monetization: IAP and ad revenue transactions
+- Experiments: player-level A/B test assignments
+
+All tables are linked using player_id as the primary key.
+## Metric Calculation
+Core product KPIs such as DAU, retention, and ARPU were calculated
+using event-level telemetry and transaction data. Metrics were
+validated at daily and cohort levels to ensure correctness before
+further analysis.
 
